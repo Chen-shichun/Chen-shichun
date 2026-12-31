@@ -1,3 +1,4 @@
-<p align="center">
-  <img src="beagle.png" alt="pixel beagle on a flower lawn" width="800">
+﻿<p align="center">
+  <img src="beagle.gif" alt="pixel beagle wagging its tail on a flower lawn" width="800">
 </p>
+
