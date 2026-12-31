@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="profile.jpg" alt="profile picture" width="240">
+  <img src="banner.png" alt="pixel flower garden" width="800">
 </p>
